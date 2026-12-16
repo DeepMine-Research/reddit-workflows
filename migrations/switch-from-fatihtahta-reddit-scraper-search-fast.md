@@ -74,12 +74,12 @@ To convert a saved input file to DeepMine's own field names instead, run `node m
 
 Published Apify Store prices on December 4, 2026, in USD. Neither Actor charges a start fee.
 
-| Apify plan | Search Fast | DeepMine Reddit Actors | DeepMine is lower by |
+| Apify plan | Search Fast | DeepMine Reddit Scraper | DeepMine is lower by |
 | --- | ---: | ---: | ---: |
-| Free | $1.49 | $0.49 | 3x |
-| Starter (Bronze) | $1.39 | **$0.35** | 4x |
-| Scale (Silver) | $1.29 | $0.29 | 4.4x |
-| Business (Gold) | $1.19 | **$0.12** | 9.9x |
+| Free | $1.49 | $0.07 | 21.3x |
+| Starter (Bronze) | $1.39 | **$0.07** | 19.9x |
+| Scale (Silver) | $1.29 | $0.06 | 21.5x |
+| Business (Gold) | $1.19 | **$0.05** | 23.8x |
 
 **Public 30-day run success on Apify Store, December 4, 2026:** Reddit Comments Scraper 99.7% of 73,407 runs, Subreddit Scraper 99.1%, Reddit Scraper 98.4%, Reddit Search Scraper 97.6% of 132,758 runs. Search Fast: 99.2%.
 

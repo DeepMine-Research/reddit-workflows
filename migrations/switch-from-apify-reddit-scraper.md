@@ -65,14 +65,14 @@ The run log shows a short note for each key it reads, such as `Input: using sear
 
 Published Apify Store prices on December 4, 2026, in USD. Apify Reddit Scraper also charges $0.001 per run start and $0.50 per 1,000 for its no-result event. DeepMine charges one rate for every result type and nothing for empty results.
 
-| Apify plan | Apify posts | Apify comments | Apify users | DeepMine, any result type |
+| Apify plan | Apify posts | Apify comments | Apify users | DeepMine Reddit Scraper, any result type |
 | --- | ---: | ---: | ---: | ---: |
-| Free | $4.00 | $3.20 | $2.00 | $0.49 |
-| Starter (Bronze) | $3.50 | $2.90 | $1.75 | **$0.35** |
-| Scale (Silver) | $3.00 | $2.50 | $1.40 | $0.29 |
-| Business (Gold) | $2.50 | $2.00 | $1.00 | **$0.12** |
+| Free | $4.00 | $3.20 | $2.00 | $0.07 |
+| Starter (Bronze) | $3.50 | $2.90 | $1.75 | **$0.07** |
+| Scale (Silver) | $3.00 | $2.50 | $1.40 | $0.06 |
+| Business (Gold) | $2.50 | $2.00 | $1.00 | **$0.05** |
 
-On Starter, posts cost 10x less and comments 8.3x less. On Business, posts cost 20.8x less and comments 16.7x less.
+On Starter, posts cost 50x less and comments 41.4x less. On Business, posts cost 50x less and comments 40x less.
 
 **Public 30-day run success on Apify Store, December 4, 2026:** Apify Reddit Scraper 87.5% of 21,416 runs. DeepMine Reddit Comments Scraper 99.7% of 73,407 runs, Subreddit Scraper 99.1%, Reddit Scraper 98.4%, Reddit Search Scraper 97.6% of 132,758 runs.
 

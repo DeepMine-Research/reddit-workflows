@@ -122,24 +122,25 @@ To convert a saved input file to DeepMine's own field names instead, run `python
 
 Published Apify Store prices on December 4, 2026, in USD. Automation Lab also charges $0.003 for every run start. DeepMine charges no start fee.
 
-| Apify plan | Automation Lab posts | Automation Lab comments | DeepMine posts or comments |
+| Apify plan | Automation Lab posts | Automation Lab comments | DeepMine Reddit Scraper, posts or comments |
 | --- | ---: | ---: | ---: |
-| Free | $1.15 | $0.75 | $0.49 |
-| Starter (Bronze) | $1.00 | $0.65 | **$0.35** |
-| Scale (Silver) | $0.78 | $0.51 | $0.29 |
-| Business (Gold) | $0.60 | $0.39 | **$0.12** |
+| Free | $1.15 | $0.75 | $0.07 |
+| Starter (Bronze) | $1.00 | $0.65 | **$0.07** |
+| Scale (Silver) | $0.78 | $0.51 | $0.06 |
+| Business (Gold) | $0.60 | $0.39 | **$0.05** |
 
-On Business, post rows cost 5x less and comment rows 3.25x less. A scheduled job that runs every hour pays Automation Lab's start fee 720 times a month, which is $2.16 before any results.
+On Business, post rows cost 12x less and comment rows 7.8x less. A scheduled job that runs every hour pays Automation Lab's start fee 720 times a month, which is $2.16 before any results.
 
 ## Speed and reliability
 
-**Benchmark, December 3, 2026.** Two public cases of 10 results each on Apify at Starter prices. DeepMine ran on Reddit Posts Scraper, which uses the same Reddit engine and price as Reddit Search Scraper.
+**Benchmark, December 3, 2026.** Two public cases of 10 results each on Apify at the Starter prices of that day. DeepMine ran on Reddit Posts Scraper, which uses the same Reddit engine as Reddit Search Scraper.
 
+<!-- price-sync: ignore -->
 | Measure | DeepMine | Automation Lab |
 | --- | --- | --- |
 | Cases succeeded | 2 of 2 | 2 of 2 |
 | Average time per case | **6.0s** | 7.6s |
-| Charged per 1,000 results | **$0.35** | $1.30 |
+| Charged per 1,000 results that day | **$0.35** | $1.30 |
 | `selftext` or `body` filled | 100% | 95% |
 
 **Public 30-day run success on Apify Store, December 4, 2026:** Reddit Comments Scraper 99.7% of 73,407 runs, Subreddit Scraper 99.1%, Reddit Scraper 98.4%, Reddit Search Scraper 97.6% of 132,758 runs. Automation Lab Reddit Scraper: 98.6%.

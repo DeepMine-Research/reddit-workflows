@@ -1,4 +1,4 @@
-# Switching from maximedupre/reddit-comments-search-scraper: Change One Line, Search Reddit Comments for $0.35 per 1,000
+# Switching from maximedupre/reddit-comments-search-scraper: Change One Line, Search Reddit Comments for $0.07 per 1,000
 
 Find Reddit comments that mention a keyword with DeepMine Reddit Search Scraper. It reads Comments Search's input keys as they are, so your saved input runs unchanged after you change the Actor ID. No Reddit login, cookie, or OAuth app is needed, and there is no start fee.
 
@@ -86,10 +86,10 @@ Published Apify Store prices on December 4, 2026, in USD. Neither Actor charges 
 
 | Apify plan | Comments Search | DeepMine Reddit Search Scraper | DeepMine is lower by |
 | --- | ---: | ---: | ---: |
-| Free | $2.65 | $0.49 | 5.4x |
-| Starter (Bronze) | $2.65 | **$0.35** | 7.6x |
-| Scale (Silver) | $2.65 | $0.29 | 9.1x |
-| Business (Gold) | $2.65 | **$0.12** | 22x |
+| Free | $2.65 | $0.07 | 37.9x |
+| Starter (Bronze) | $2.65 | **$0.07** | 37.9x |
+| Scale (Silver) | $2.65 | $0.06 | 44.2x |
+| Business (Gold) | $2.65 | **$0.05** | 53x |
 
 **Public 30-day run success on Apify Store, December 4, 2026:** Comments Search 41.5% of 585 runs. DeepMine Reddit Search Scraper 97.6% of 132,758 runs.
 

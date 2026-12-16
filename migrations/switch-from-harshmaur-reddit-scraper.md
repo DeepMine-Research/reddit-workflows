@@ -121,15 +121,15 @@ Harshmaur's field names come from its public README on December 4, 2026. `title`
 
 Published Apify Store prices on December 4, 2026, in USD. DeepMine charges no start fee.
 
-| Apify plan | Harshmaur Reddit Scraper | Harshmaur Pro | Harshmaur Comments | DeepMine Reddit Actors |
+| Apify plan | Harshmaur Reddit Scraper | Harshmaur Pro | Harshmaur Comments | DeepMine Reddit Scraper |
 | --- | ---: | ---: | ---: | ---: |
-| Free | $2.00 | $1.50 | $1.50 | $0.49 |
-| Starter (Bronze) | $1.80 | $1.40 | $1.50 | **$0.35** |
-| Scale (Silver) | $1.60 | $1.30 | $1.50 | $0.29 |
-| Business (Gold) | $1.50 | $0.60 | $1.50 | **$0.12** |
+| Free | $2.00 | $1.50 | $1.50 | $0.07 |
+| Starter (Bronze) | $1.80 | $1.40 | $1.50 | **$0.07** |
+| Scale (Silver) | $1.60 | $1.30 | $1.50 | $0.06 |
+| Business (Gold) | $1.50 | $0.60 | $1.50 | **$0.05** |
 | Start fee per run | $0.02 per GB of memory | $0.01 per GB of memory | $0.02 per GB of memory | none |
 
-On Starter, DeepMine is 4x to 5.1x lower. On Business, it is 5x to 12.5x lower. Harshmaur charges extra for AI analysis and custom labels.
+On Starter, DeepMine is 20x to 25.7x lower. On Business, it is 12x to 30x lower. Harshmaur charges extra for AI analysis and custom labels.
 
 **Public 30-day run success on Apify Store, December 4, 2026:** Reddit Comments Scraper 99.7% of 73,407 runs, Subreddit Scraper 99.1%, Reddit Scraper 98.4%, Reddit Search Scraper 97.6% of 132,758 runs. Harshmaur Reddit Scraper: 98.6%. Harshmaur Pro: 99.0%.
 

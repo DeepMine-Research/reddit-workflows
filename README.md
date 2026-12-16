@@ -16,16 +16,16 @@ Start with **Reddit Scraper** for mixed inputs, such as a search term and a thre
 
 | Actor | Use it for | Free | Bronze | Silver | Gold |
 | --- | --- | ---: | ---: | ---: | ---: |
-| [Reddit Scraper](https://apify.com/deepmine/reddit-scraper) | Search and collect posts, comments, users, and communities | $0.49 | $0.35 | $0.29 | $0.12 |
-| [Reddit Posts Scraper](https://apify.com/deepmine/reddit-posts-scraper) | Read posts by keyword, subreddit, user, or URL | $0.49 | $0.35 | $0.29 | $0.12 |
-| [Reddit Comments Scraper](https://apify.com/deepmine/reddit-comments-scraper) | Read comments and nested replies from thread URLs | $0.49 | $0.35 | $0.29 | $0.12 |
-| [Subreddit Scraper](https://apify.com/deepmine/subreddit-scraper) | Collect posts from communities you already know | $0.45 | $0.35 | $0.29 | $0.12 |
-| [Reddit Search Scraper](https://apify.com/deepmine/reddit-search-scraper) | Search by keyword across posts, comments, communities, or users | $0.49 | $0.35 | $0.29 | $0.12 |
-| [Reddit User Scraper](https://apify.com/deepmine/reddit-user-scraper) | Collect public profiles, posts, or comments from usernames | $0.49 | $0.35 | $0.29 | $0.12 |
+| [Reddit Scraper](https://apify.com/deepmine/reddit-scraper) | Search and collect posts, comments, users, and communities | $0.07 | $0.07 | $0.06 | $0.05 |
+| [Reddit Posts Scraper](https://apify.com/deepmine/reddit-posts-scraper) | Read posts by keyword, subreddit, user, or URL | $0.09 | $0.07 | $0.06 | $0.05 |
+| [Reddit Comments Scraper](https://apify.com/deepmine/reddit-comments-scraper) | Read comments and nested replies from thread URLs | $0.18 | $0.15 | $0.13 | $0.12 |
+| [Subreddit Scraper](https://apify.com/deepmine/subreddit-scraper) | Collect posts from communities you already know | $0.09 | $0.07 | $0.06 | $0.05 |
+| [Reddit Search Scraper](https://apify.com/deepmine/reddit-search-scraper) | Search by keyword across posts, comments, communities, or users | $0.07 | $0.07 | $0.06 | $0.05 |
+| [Reddit User Scraper](https://apify.com/deepmine/reddit-user-scraper) | Collect public profiles, posts, or comments from usernames | $0.09 | $0.07 | $0.06 | $0.05 |
 | [Reddit API](https://apify.com/deepmine/reddit-api) | Get structured Reddit rows from URLs and search terms | $0.49 | $0.35 | $0.29 | $0.12 |
-| [Reddit Subreddit Finder](https://apify.com/deepmine/reddit-subreddit-finder) | Discover communities by topic, with optional rules and activity | $0.99 | $0.69 | $0.55 | $0.35 |
+| [Reddit Subreddit Finder](https://apify.com/deepmine/reddit-subreddit-finder) | Discover communities by topic, with optional rules and activity | $0.69 | $0.69 | $0.55 | $0.35 |
 | [Reddit Trends Finder](https://apify.com/deepmine/subreddit-trend-finder) | Rank rising, hot, or new threads by momentum | $1.49 | $0.99 | $0.79 | $0.55 |
-| [Reddit Mentions Scraper](https://apify.com/deepmine/reddit-mentions-scraper) | Find posts and comments mentioning a brand or phrase | $0.59 | $0.45 | $0.35 | $0.22 |
+| [Reddit Mentions Scraper](https://apify.com/deepmine/reddit-mentions-scraper) | Find posts and comments mentioning a brand or phrase | $0.45 | $0.45 | $0.35 | $0.22 |
 | [Reddit Lead Generation Scraper](https://apify.com/deepmine/reddit-lead-gen-scraper) | Find public buying and recommendation requests | $0.59 | $0.45 | $0.35 | $0.22 |
 | [Reddit Brand Monitor](https://apify.com/deepmine/reddit-brand-monitor) | Track brand mentions and engagement | $0.59 | $0.45 | $0.35 | $0.22 |
 | [Reddit Sentiment Tracker](https://apify.com/deepmine/reddit-sentiment-tracker) | Find mentions with sentiment labels and scores | $0.59 | $0.45 | $0.35 | $0.22 |
@@ -45,7 +45,7 @@ Each guide shows the one-line Actor ID change in Python, Node.js, cURL, and n8n,
 | `harshmaur/reddit-scraper` and Pro | [Same input keys, no start fee](migrations/switch-from-harshmaur-reddit-scraper.md) |
 | `fatihtahta/reddit-scraper-search-fast` | [Explained empty runs, up to 9.9x lower cost](migrations/switch-from-fatihtahta-reddit-scraper-search-fast.md) |
 | `apify/reddit-scraper` | [Up to 20x lower cost per post](migrations/switch-from-apify-reddit-scraper.md) |
-| `maximedupre/reddit-comments-search-scraper` | [Search Reddit comments for $0.35 per 1,000](migrations/switch-from-maximedupre-reddit-comments-search-scraper.md) |
+| `maximedupre/reddit-comments-search-scraper` | [Search Reddit comments for $0.07 per 1,000](migrations/switch-from-maximedupre-reddit-comments-search-scraper.md) |
 | Reddit RSS feeds and the n8n Reddit node | [Reddit API and RSS shutdown guide](reddit-api-and-rss-shutdown.md) |
 
 **NSFW filter.** Lowercase `includeNsfw` works as it is on Reddit Search Scraper, Reddit Scraper, Reddit Posts Scraper, and Reddit Comments Scraper: `"includeNsfw": false` keeps NSFW posts out. DeepMine includes NSFW posts by default, so if your old Actor left them out by default and your input never set the key, add `"includeNsfw": false`. On Subreddit Scraper and Reddit User Scraper, send `"includeNSFW": false` with capital letters when you use their own `subreddits` or `users` fields.

@@ -141,14 +141,14 @@ Most post fields keep their Lite names: `dataType`, `id`, `parsedId`, `url`, `us
 
 Published Apify Store prices on December 4, 2026, in USD per 1,000 results.
 
-| Apify plan | Reddit Scraper Lite | DeepMine Reddit Actors | DeepMine is lower by |
+| Apify plan | Reddit Scraper Lite | DeepMine Reddit Scraper | DeepMine is lower by |
 | --- | ---: | ---: | ---: |
-| Free | $1.80 plus platform usage | $0.49 | 3.7x |
-| Starter (Bronze) | $1.53 plus platform usage | **$0.35** | 4.4x |
-| Scale (Silver) | $1.27 plus platform usage | $0.29 | 4.4x |
-| Business (Gold) | $1.00 plus platform usage | **$0.12** | 8.3x |
+| Free | $1.80 plus platform usage | $0.07 | 25.7x |
+| Starter (Bronze) | $1.53 plus platform usage | **$0.07** | 21.9x |
+| Scale (Silver) | $1.27 plus platform usage | $0.06 | 21.2x |
+| Business (Gold) | $1.00 plus platform usage | **$0.05** | 20x |
 
-DeepMine Actors charge **no start fee** and no platform usage on top of the result price. Subreddit Scraper is $0.45 on Free. In the benchmark below, Reddit Scraper Lite's passing case cost $1.74 per 1,000 results on Starter once platform usage was added.
+DeepMine Actors charge **no start fee** and no platform usage on top of the result price. Subreddit Scraper is $0.09 on Free. In the benchmark below, Reddit Scraper Lite's passing case cost $1.74 per 1,000 results on Starter once platform usage was added.
 
 ## Speed and reliability
 

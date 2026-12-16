@@ -11,7 +11,7 @@ Each guide shows the Actor ID change in Python, Node.js, cURL, and n8n, the inpu
 | `automation-lab/reddit-scraper` | [No start fee, up to 5x lower post cost](switch-from-automation-lab-reddit-scraper.md) | Only the Actor ID. Change an `outputFormat` of `"default"` to `"standard"`. |
 | `fatihtahta/reddit-scraper-search-fast` | [Explained empty runs, up to 9.9x lower cost](switch-from-fatihtahta-reddit-scraper-search-fast.md) | Only the Actor ID. Search Fast field names are read as they are. |
 | `apify/reddit-scraper` | [Up to 20x lower cost per post](switch-from-apify-reddit-scraper.md) | Only the Actor ID, in every scrape mode |
-| `maximedupre/reddit-comments-search-scraper` | [Search Reddit comments for $0.35 per 1,000](switch-from-maximedupre-reddit-comments-search-scraper.md) | Only the Actor ID. Comments Search field names are read as they are. |
+| `maximedupre/reddit-comments-search-scraper` | [Search Reddit comments for $0.07 per 1,000](switch-from-maximedupre-reddit-comments-search-scraper.md) | Only the Actor ID. Comments Search field names are read as they are. |
 | Reddit RSS feeds, the n8n RSS Read node, or the n8n Reddit node | [Reddit API and RSS shutdown guide](../reddit-api-and-rss-shutdown.md) | A drop-in n8n template that keeps RSS field names |
 
 **NSFW filter.** Lowercase `includeNsfw` works as it is on Reddit Search Scraper, Reddit Scraper, Reddit Posts Scraper, and Reddit Comments Scraper: `"includeNsfw": false` keeps NSFW posts out. DeepMine includes NSFW posts by default, so if your old Actor left them out by default and your input never set the key, add `"includeNsfw": false`. On Subreddit Scraper and Reddit User Scraper, send `"includeNSFW": false` with capital letters when you use their own `subreddits` or `users` fields.
@@ -43,22 +43,29 @@ When your source input needs several runs, add `--plan`. The output is an array 
 
 ## Cost for comparable raw rows
 
-USD for one run and 1,000 raw rows, using listed seller charges on December 4, 2026 UTC. The equivalent DeepMine raw-row rate is **$0.49 Free**, **$0.35 Bronze**, **$0.29 Silver**, and **$0.12 Gold** per 1,000 results.
+USD for one run and 1,000 raw rows, using listed seller charges on December 4, 2026 UTC. DeepMine prices checked December 15, 2026.
+
+<!-- price-sync: actor=deepmine/reddit-scraper -->
+The converted Reddit Scraper and Reddit Search Scraper runs cost **$0.07 Free**, **$0.07 Bronze**, **$0.06 Silver**, and **$0.05 Gold** per 1,000 results.
+
+<!-- price-sync: actor=deepmine/reddit-comments-scraper -->
+Reddit Comments Scraper, used for Bulk Comments, costs **$0.18 Free** and **$0.12 Gold** per 1,000 results.
 
 | Source and workload | Source Free | Source Gold | DeepMine savings Free / Gold |
 | --- | ---: | ---: | ---: |
-| [Trudax Lite](https://apify.com/trudax/reddit-scraper-lite), raw results plus platform usage | $1.80 | $1.00 | 73% / 88% |
-| [Automation Lab](https://apify.com/automation-lab/reddit-scraper), post rows | $1.153 | $0.603 | 58% / 80% |
-| Automation Lab, comment rows | $0.753 | $0.393 | 35% / 69% |
-| [Harshmaur](https://apify.com/harshmaur/reddit-scraper), raw results | $2.02 | $1.52 | 76% / 92% |
-| [Harshmaur Pro](https://apify.com/harshmaur/reddit-scraper-pro), raw results | $1.51 | $0.61 | 68% / 80% |
-| [Fatihtahta Search Fast](https://apify.com/fatihtahta/reddit-scraper-search-fast), raw results | $1.49 | $1.19 | 67% / 90% |
-| [Clearpath Search](https://apify.com/clearpath/reddit-search-scraper), raw results | $1.00099 | $1.00099 | 51% / 88% |
-| [Apify Reddit Scraper](https://apify.com/apify/reddit-scraper), post rows | $4.001 | $2.501 | 88% / 95% |
-| Apify Reddit Scraper, comment rows | $3.201 | $2.001 | 85% / 94% |
-| [Maxime Dupre Comments Search](https://apify.com/maximedupre/reddit-comments-search-scraper), comment rows | $2.65 | $2.65 | 82% / 95% |
-| [Clearpath Bulk Comments](https://apify.com/clearpath/reddit-post-comments-bulk-scraper), 1 parent + 1,000 comments | $1.0035 | $1.0035 | 51% / 88% |
+| [Trudax Lite](https://apify.com/trudax/reddit-scraper-lite), raw results plus platform usage | $1.80 | $1.00 | 96% / 95% |
+| [Automation Lab](https://apify.com/automation-lab/reddit-scraper), post rows | $1.153 | $0.603 | 94% / 92% |
+| Automation Lab, comment rows | $0.753 | $0.393 | 91% / 87% |
+| [Harshmaur](https://apify.com/harshmaur/reddit-scraper), raw results | $2.02 | $1.52 | 97% / 97% |
+| [Harshmaur Pro](https://apify.com/harshmaur/reddit-scraper-pro), raw results | $1.51 | $0.61 | 95% / 92% |
+| [Fatihtahta Search Fast](https://apify.com/fatihtahta/reddit-scraper-search-fast), raw results | $1.49 | $1.19 | 95% / 96% |
+| [Clearpath Search](https://apify.com/clearpath/reddit-search-scraper), raw results | $1.00099 | $1.00099 | 93% / 95% |
+| [Apify Reddit Scraper](https://apify.com/apify/reddit-scraper), post rows | $4.001 | $2.501 | 98% / 98% |
+| Apify Reddit Scraper, comment rows | $3.201 | $2.001 | 98% / 98% |
+| [Maxime Dupre Comments Search](https://apify.com/maximedupre/reddit-comments-search-scraper), comment rows | $2.65 | $2.65 | 97% / 98% |
+| [Clearpath Bulk Comments](https://apify.com/clearpath/reddit-post-comments-bulk-scraper), 1 parent + 1,000 comments | $1.0035 | $1.0035 | 82% / 88% |
 
-For the Bulk Comments example, DeepMine counts the parent row too: $0.49049 Free or $0.12012 Gold. Percentages are rounded and compare the same plan tier. These examples exclude account credits, taxes, separate usage charges, and optional services. Trudax Lite also bills platform usage to the user, and Apify Reddit Scraper charges a separate no-result event. AI labels, bundled documents, and managed delivery are different workloads. Check the Store listings for current rates.
+<!-- price-sync: ignore -->
+For the Bulk Comments example, DeepMine counts the parent row too: $0.18018 Free or $0.12012 Gold. Percentages are rounded and compare the same plan tier. These examples exclude account credits, taxes, separate usage charges, and optional services. Trudax Lite also bills platform usage to the user, and Apify Reddit Scraper charges a separate no-result event. AI labels, bundled documents, and managed delivery are different workloads. Check the Store listings for current rates.
 
 For direct delivery, see the [Slack and Notion lead alerts](../README.md#slack-and-notion-lead-alerts) and [Google Sheets and HubSpot brand monitor](../README.md#brand-mentions-in-google-sheets-and-hubspot).
