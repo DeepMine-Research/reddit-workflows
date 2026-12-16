@@ -1,0 +1,9 @@
+{
+  "subreddits": [
+    "smallbusiness"
+  ],
+  "sort": "top",
+  "time": "week",
+  "maxItemsPerSource": 25,
+  "maxResults": 25
+}

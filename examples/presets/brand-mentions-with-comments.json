@@ -1,0 +1,11 @@
+{
+  "searches": [
+    "Shopify"
+  ],
+  "searchSort": "new",
+  "searchTime": "week",
+  "maxItemsPerSource": 20,
+  "includeComments": true,
+  "maxCommentsPerPost": 10,
+  "maxResults": 220
+}
