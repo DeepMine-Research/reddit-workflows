@@ -77,7 +77,7 @@ curl -sS -X POST \
 | `harshmaur/reddit-comments-scraper` with `postUrls` | [`deepmine/reddit-comments-scraper`](https://apify.com/deepmine/reddit-comments-scraper) |
 | Full subreddit feeds | [`deepmine/subreddit-scraper`](https://apify.com/deepmine/subreddit-scraper) with community names in `subreddits` |
 | Keyword search only | [`deepmine/reddit-search-scraper`](https://apify.com/deepmine/reddit-search-scraper) |
-| AI sentiment labels | [`deepmine/reddit-sentiment-tracker`](https://apify.com/deepmine/reddit-sentiment-tracker) labels each mention positive, negative, or neutral with a score. It does not use an LLM. |
+| AI sentiment labels | [`deepmine/reddit-mentions-scraper`](https://apify.com/deepmine/reddit-mentions-scraper) labels each mention positive, negative, or neutral with a score. It does not use an LLM. |
 
 ## Input fields that work as they are
 

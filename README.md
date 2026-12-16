@@ -10,6 +10,25 @@ Collect public Reddit posts and comments, send brand alerts, capture buying sign
 - [Connect an AI agent with MCP](#connect-an-ai-agent-with-mcp)
 - [Load Reddit Markdown into LangChain or LlamaIndex](#load-cited-markdown-for-rag)
 
+**All-in prices, checked December 15, 2026** (USD per 1,000 results, no start fees):
+
+| Actor | Use it for | Free | Business |
+| --- | --- | ---: | ---: |
+| [Reddit Scraper](https://apify.com/deepmine/reddit-scraper) | Posts, comments, users and communities | $0.07 | $0.05 |
+| [Reddit Mentions Scraper](https://apify.com/deepmine/reddit-mentions-scraper) | Brand mentions with sentiment labels | $0.45 | $0.22 |
+
+For comparison, `trudax/reddit-scraper-lite` lists $1.80 on Free and $1.00 on Business per 1,000 results.
+
+> **Running 100k+ rows a month?** Email [enterprise@preternix.com](mailto:enterprise@preternix.com) for a free 1,000-row side-by-side test and a Business plan cost projection.
+
+Try it with your `APIFY_TOKEN` set. The run stops at $0.05:
+
+```bash
+curl -s -X POST "https://api.apify.com/v2/acts/deepmine~reddit-scraper/run-sync-get-dataset-items?maxTotalChargeUsd=0.05" \
+  -H "Authorization: Bearer $APIFY_TOKEN" -H "Content-Type: application/json" \
+  -d '{"searches":["Shopify"],"searchType":"posts","maxResults":10}'
+```
+
 ## Which Reddit Actor should I use?
 
 Start with **Reddit Scraper** for mixed inputs, such as a search term and a thread URL in one run. Pick a specialist when you know the source or want ranked mentions, buying signals, or community discovery.
@@ -21,14 +40,11 @@ Start with **Reddit Scraper** for mixed inputs, such as a search term and a thre
 | [Reddit Comments Scraper](https://apify.com/deepmine/reddit-comments-scraper) | Read comments and nested replies from thread URLs | $0.18 | $0.15 | $0.13 | $0.12 |
 | [Subreddit Scraper](https://apify.com/deepmine/subreddit-scraper) | Collect posts from communities you already know | $0.09 | $0.07 | $0.06 | $0.05 |
 | [Reddit Search Scraper](https://apify.com/deepmine/reddit-search-scraper) | Search by keyword across posts, comments, communities, or users | $0.07 | $0.07 | $0.06 | $0.05 |
-| [Reddit User Scraper](https://apify.com/deepmine/reddit-user-scraper) | Collect public profiles, posts, or comments from usernames | $0.09 | $0.07 | $0.06 | $0.05 |
 | [Reddit API](https://apify.com/deepmine/reddit-api) | Get structured Reddit rows from URLs and search terms | $0.49 | $0.35 | $0.29 | $0.12 |
 | [Reddit Subreddit Finder](https://apify.com/deepmine/reddit-subreddit-finder) | Discover communities by topic, with optional rules and activity | $0.69 | $0.69 | $0.55 | $0.35 |
 | [Reddit Trends Finder](https://apify.com/deepmine/subreddit-trend-finder) | Rank rising, hot, or new threads by momentum | $1.49 | $0.99 | $0.79 | $0.55 |
-| [Reddit Mentions Scraper](https://apify.com/deepmine/reddit-mentions-scraper) | Find posts and comments mentioning a brand or phrase | $0.45 | $0.45 | $0.35 | $0.22 |
+| [Reddit Mentions Scraper](https://apify.com/deepmine/reddit-mentions-scraper) | Track brand mentions in posts and comments, with sentiment labels and change tracking | $0.45 | $0.45 | $0.35 | $0.22 |
 | [Reddit Lead Generation Scraper](https://apify.com/deepmine/reddit-lead-gen-scraper) | Find public buying and recommendation requests | $0.59 | $0.45 | $0.35 | $0.22 |
-| [Reddit Brand Monitor](https://apify.com/deepmine/reddit-brand-monitor) | Track brand mentions and engagement | $0.59 | $0.45 | $0.35 | $0.22 |
-| [Reddit Sentiment Tracker](https://apify.com/deepmine/reddit-sentiment-tracker) | Find mentions with sentiment labels and scores | $0.59 | $0.45 | $0.35 | $0.22 |
 
 The table shows USD per 1,000 delivered results, checked December 4, 2026 (UTC). Free, Bronze, Silver, and Gold are Apify's Free, Starter, Scale, and Business plans. Each Actor charges per result with no start fee. See its Store listing for all plans and current rates.
 
@@ -48,7 +64,7 @@ Each guide shows the one-line Actor ID change in Python, Node.js, cURL, and n8n,
 | `maximedupre/reddit-comments-search-scraper` | [Search Reddit comments for $0.07 per 1,000](migrations/switch-from-maximedupre-reddit-comments-search-scraper.md) |
 | Reddit RSS feeds and the n8n Reddit node | [Reddit API and RSS shutdown guide](reddit-api-and-rss-shutdown.md) |
 
-**NSFW filter.** Lowercase `includeNsfw` works as it is on Reddit Search Scraper, Reddit Scraper, Reddit Posts Scraper, and Reddit Comments Scraper: `"includeNsfw": false` keeps NSFW posts out. DeepMine includes NSFW posts by default, so if your old Actor left them out by default and your input never set the key, add `"includeNsfw": false`. On Subreddit Scraper and Reddit User Scraper, send `"includeNSFW": false` with capital letters when you use their own `subreddits` or `users` fields.
+**NSFW filter.** Lowercase `includeNsfw` works as it is on Reddit Search Scraper, Reddit Scraper, Reddit Posts Scraper, and Reddit Comments Scraper: `"includeNsfw": false` keeps NSFW posts out. DeepMine includes NSFW posts by default, so if your old Actor left them out by default and your input never set the key, add `"includeNsfw": false`. On Subreddit Scraper, send `"includeNSFW": false` with capital letters when you use its own `subreddits` field.
 
 ## Run a Reddit search
 
@@ -94,7 +110,7 @@ Both examples read [the same input](examples/reddit-search.json) and print one J
 | [Brand mentions to Sheets and CRM](n8n/reddit-brand-monitor-google-sheets-crm.json) | Every 6 hours | Connect a spreadsheet. Optionally enable the HubSpot or other CRM webhook. |
 | [RSS feed replacement](n8n/reddit-rss-feed-replacement.json) | Hourly | Replace **Your Next Step** with the nodes after your old RSS Read node. See the [shutdown guide](reddit-api-and-rss-shutdown.md#drop-in-n8n-template-for-rss-read). |
 | [Lead monitoring, no cookies](n8n/reddit-lead-monitoring-no-cookies.json) | Every 3 hours | Runs Reddit Search Scraper. Create a `Leads` tab with the [lead monitoring headers](#lead-monitoring-sentiment-and-thread-export), which start with `reddit_key`. |
-| [Brand sentiment pipeline](n8n/reddit-brand-sentiment-pipeline.json) | 07:00 daily | Runs Reddit Sentiment Tracker. Create a `Sentiment` tab and select a Slack channel for the daily digest. |
+| [Brand sentiment pipeline](n8n/reddit-brand-sentiment-pipeline.json) | 07:00 daily | Runs Reddit Mentions Scraper, which labels each mention positive, negative, or neutral. Create a `Sentiment` tab and select a Slack channel for the daily digest. |
 | [Comment thread export](n8n/reddit-comment-thread-export.json) | Manual | Runs Reddit Comments Scraper on the thread links in **Start Actor**. Create a `Comments` tab. |
 
 Give the Slack app permission to post to your channel and invite it if required. Brand alerts search the past day, so consecutive alerts can overlap. The trends workflow sends a short message even when there are no rising threads.

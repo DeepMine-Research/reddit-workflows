@@ -45,7 +45,7 @@
         "authentication": "genericCredentialType",
         "genericAuthType": "httpBearerAuth",
         "method": "POST",
-        "url": "https://api.apify.com/v2/acts/deepmine~reddit-brand-monitor/runs?timeout=240&maxTotalChargeUsd=0.10",
+        "url": "https://api.apify.com/v2/acts/deepmine~reddit-mentions-scraper/runs?timeout=240&maxTotalChargeUsd=0.10",
         "sendBody": true,
         "specifyBody": "json",
         "jsonBody": "{\n  \"keywords\": [\n    \"Example Studio\"\n  ],\n  \"sortBy\": \"new\",\n  \"timeFilter\": \"day\",\n  \"searchPosts\": true,\n  \"searchComments\": true,\n  \"maxResultsPerKeyword\": 30,\n  \"matchMode\": \"phrase\",\n  \"trackChanges\": false,\n  \"includeSummaryRows\": false,\n  \"outputFormat\": \"json\"\n}",

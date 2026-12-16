@@ -65,7 +65,7 @@ The run log shows a short note for each key it reads, such as `Input: using quer
 These Search Fast options have no effect on DeepMine:
 
 - `strictSearch`. For strict matching, use `strictTokenFilter: true` or `matchMode: "phrase"` for an exact phrase.
-- `sentiment_analysis` and `content_analysis`. For sentiment labels, run [`deepmine/reddit-sentiment-tracker`](https://apify.com/deepmine/reddit-sentiment-tracker) or import the [brand sentiment n8n template](../n8n/reddit-brand-sentiment-pipeline.json).
+- `sentiment_analysis` and `content_analysis`. For sentiment labels, run [`deepmine/reddit-mentions-scraper`](https://apify.com/deepmine/reddit-mentions-scraper) or import the [brand sentiment n8n template](../n8n/reddit-brand-sentiment-pipeline.json).
 - `mcpConnectors`.
 
 To convert a saved input file to DeepMine's own field names instead, run `node migrations/convert_input.mjs fatihtahta input.json`. See the [Search Fast converter guide](from-fatihtahta.md).

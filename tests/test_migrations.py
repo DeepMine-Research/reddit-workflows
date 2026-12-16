@@ -136,7 +136,7 @@ class InputMigrationTests(unittest.TestCase):
                     json.loads(path.read_text(encoding="utf-8"))
         workflows = {
             "reddit-lead-alerts-slack-notion.json": "reddit-lead-gen-scraper",
-            "reddit-brand-monitor-google-sheets-crm.json": "reddit-brand-monitor",
+            "reddit-brand-monitor-google-sheets-crm.json": "reddit-mentions-scraper",
         }
         for filename, actor in workflows.items():
             workflow = json.loads((ROOT / "n8n" / filename).read_text(encoding="utf-8"))

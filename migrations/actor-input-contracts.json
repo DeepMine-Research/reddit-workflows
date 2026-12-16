@@ -74,7 +74,7 @@
       "outputFormat": {"type":"string","enum":["json","rag_markdown"]}
     }
   },
-  "reddit-brand-monitor": {
+  "reddit-mentions-scraper": {
     "type": "object",
     "required": ["keywords"],
     "properties": {

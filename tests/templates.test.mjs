@@ -46,7 +46,7 @@ const wrongComment = { ...searchComment, id: 't1_dddd4', parsedId: 'dddd4',
 test('every new template is a well-formed n8n import wired to a DeepMine Actor', () => {
   const actors = [
     [lead, 'deepmine~reddit-search-scraper'],
-    [sentiment, 'deepmine~reddit-sentiment-tracker'],
+    [sentiment, 'deepmine~reddit-mentions-scraper'],
     [thread, 'deepmine~reddit-comments-scraper'],
     [rss, 'deepmine~subreddit-scraper'],
   ];
@@ -87,17 +87,17 @@ test('lead monitoring keeps unique buying signals with their own Reddit links', 
 });
 
 test('sentiment pipeline maps labels, skips repeats, and escapes the Slack digest', () => {
-  // Row shape as deepmine/reddit-sentiment-tracker writes it: type "mention", contentType "post" or "comment",
+  // Row shape as deepmine/reddit-mentions-scraper writes it: type "post" or "comment", sentimentLabel and sentimentScore,
   // prefixed ids, absolute links (a comment link uses "_" for the post slug), and summary rows mixed in.
   const post = {
-    rank: 1, type: 'mention', contentType: 'post', id: 't3_ab12', title: 'Example Studio broke my export <@channel>',
-    sentiment: 'negative', sentimentScore: -0.4, buzzScore: 3.2,
+    rank: 1, type: 'post', id: 't3_ab12', title: 'Example Studio broke my export <@channel>',
+    sentimentLabel: 'negative', sentimentScore: -0.4, buzzScore: 3.2,
     postUrl: 'https://www.reddit.com/r/design/comments/ab12/export/', commentUrl: null,
     subreddit: 'design', matchedKeywords: ['Example Studio'], score: 5, createdAt: '2026-12-04T09:00:00.000Z',
   };
   const comment = {
-    rank: 2, type: 'mention', contentType: 'comment', id: 't1_c123', title: 'Example Studio broke my export',
-    body: 'Example Studio is great', bodySnippet: 'Example Studio is great', sentiment: 'positive', sentimentScore: 0.5,
+    rank: 2, type: 'comment', id: 't1_c123', title: 'Example Studio broke my export',
+    body: 'Example Studio is great', bodySnippet: 'Example Studio is great', sentimentLabel: 'positive', sentimentScore: 0.5,
     buzzScore: 1.1, postUrl: 'https://www.reddit.com/r/design/comments/ab12/',
     commentUrl: 'https://www.reddit.com/r/design/comments/ab12/_/c123/', subreddit: 'design',
     matchedKeywords: ['Example Studio'], score: 2, createdAt: '2026-12-04T09:30:00.000Z',

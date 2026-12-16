@@ -43,14 +43,14 @@ The run log shows a short note for each key it reads, such as `Input: using sear
 
 ## Every scrape mode, one Actor ID
 
-[`deepmine/reddit-scraper`](https://apify.com/deepmine/reddit-scraper) reads all of these. The specialist Actors in the last column read the same keys at the same price, if you prefer one Actor per job. Subreddit Scraper and Reddit User Scraper read them only when the input has no `startUrls`, `subreddits`, or `users` of its own, so delete a leftover `startUrls` before you switch to one of those two.
+[`deepmine/reddit-scraper`](https://apify.com/deepmine/reddit-scraper) reads all of these. The specialist Actors in the last column read the same keys at the same price, if you prefer one Actor per job. Subreddit Scraper reads them only when the input has no `startUrls` or `subreddits` of its own, so delete a leftover `startUrls` before you switch to it.
 
 | Your Apify Reddit Scraper input | What DeepMine reads | Specialist Actor |
 | --- | --- | --- |
 | `searchQueries`, `searchSort`, `searchTimeFilter`, `maxSearchResultsPerQuery` | A Reddit search with that order and period, capped per search term | [`deepmine/reddit-search-scraper`](https://apify.com/deepmine/reddit-search-scraper) |
 | `communityNames`, `communitySort`, `communityTimeFilter`, `maxPostsPerCommunity` | Each subreddit's feed with that order and period. `rising` and `controversial` work. | [`deepmine/subreddit-scraper`](https://apify.com/deepmine/subreddit-scraper) |
 | `communityQueries` with `communityNames` | The search terms run inside each of those subreddits | [`deepmine/reddit-search-scraper`](https://apify.com/deepmine/reddit-search-scraper) |
-| `usernames`, `maxPostsPerUser` | Each user's public profile, posts, and comments, capped per user | [`deepmine/reddit-user-scraper`](https://apify.com/deepmine/reddit-user-scraper) |
+| `usernames`, `maxPostsPerUser` | Each user's public profile, posts, and comments, capped per user | [`deepmine/reddit-scraper`](https://apify.com/deepmine/reddit-scraper) |
 | `scrapeMode: "comments"` with post links in `startUrls` | Only the comments: post rows are not delivered or charged. `commentSort` and `maxCommentsPerPost` keep their names. | [`deepmine/reddit-comments-scraper`](https://apify.com/deepmine/reddit-comments-scraper) |
 | `scrapeMode: "communities"` or `"users"` with `searchQueries` | A search for communities or users | [`deepmine/reddit-search-scraper`](https://apify.com/deepmine/reddit-search-scraper) |
 | `startUrls` with mixed links | Every Reddit link it can read | None needed |

@@ -34,7 +34,7 @@ Reddit announced these changes on September 30, 2026. Dates as reported by [heis
 | Subreddit RSS, such as `/r/SaaS/new/.rss` | [`deepmine/subreddit-scraper`](https://apify.com/deepmine/subreddit-scraper) | `{"subreddits": ["SaaS"], "sort": "new", "postedAfter": "1 hour"}` on an hourly schedule |
 | Search RSS, such as `/search.rss?q=...` | [`deepmine/reddit-search-scraper`](https://apify.com/deepmine/reddit-search-scraper) | `{"searches": ["your keyword"], "searchSort": "new", "postedAfter": "1 day"}` |
 | Thread comments RSS, such as `/comments/abc123/.rss` | [`deepmine/reddit-comments-scraper`](https://apify.com/deepmine/reddit-comments-scraper) | `{"startUrls": [{"url": "https://www.reddit.com/r/SaaS/comments/abc123/"}], "commentSort": "new"}` |
-| User RSS, such as `/user/name/.rss` | [`deepmine/reddit-user-scraper`](https://apify.com/deepmine/reddit-user-scraper) | `{"users": ["name"], "postedAfter": "1 day"}` |
+| User RSS, such as `/user/name/.rss` | [`deepmine/reddit-scraper`](https://apify.com/deepmine/reddit-scraper) | `{"users": ["name"], "postedAfter": "1 day"}` |
 | n8n Reddit node: Post, Get Many | [`deepmine/subreddit-scraper`](https://apify.com/deepmine/subreddit-scraper) | `subreddits`, `sort` (`hot`, `new`, `top`, `rising`), and `maxItemsPerSource` |
 | n8n Reddit node: Post, Search | [`deepmine/reddit-search-scraper`](https://apify.com/deepmine/reddit-search-scraper) | `searches`, `withinSubreddit`, `searchSort`, and `searchTime` |
 | n8n Reddit node: Post Comment, Get Many | [`deepmine/reddit-comments-scraper`](https://apify.com/deepmine/reddit-comments-scraper) | The post link in `startUrls`, plus `maxCommentsPerPost` |

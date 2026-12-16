@@ -14,7 +14,7 @@ Each guide shows the Actor ID change in Python, Node.js, cURL, and n8n, the inpu
 | `maximedupre/reddit-comments-search-scraper` | [Search Reddit comments for $0.07 per 1,000](switch-from-maximedupre-reddit-comments-search-scraper.md) | Only the Actor ID. Comments Search field names are read as they are. |
 | Reddit RSS feeds, the n8n RSS Read node, or the n8n Reddit node | [Reddit API and RSS shutdown guide](../reddit-api-and-rss-shutdown.md) | A drop-in n8n template that keeps RSS field names |
 
-**NSFW filter.** Lowercase `includeNsfw` works as it is on Reddit Search Scraper, Reddit Scraper, Reddit Posts Scraper, and Reddit Comments Scraper: `"includeNsfw": false` keeps NSFW posts out. DeepMine includes NSFW posts by default, so if your old Actor left them out by default and your input never set the key, add `"includeNsfw": false`. On Subreddit Scraper and Reddit User Scraper, send `"includeNSFW": false` with capital letters when you use their own `subreddits` or `users` fields.
+**NSFW filter.** Lowercase `includeNsfw` works as it is on Reddit Search Scraper, Reddit Scraper, Reddit Posts Scraper, and Reddit Comments Scraper: `"includeNsfw": false` keeps NSFW posts out. DeepMine includes NSFW posts by default, so if your old Actor left them out by default and your input never set the key, add `"includeNsfw": false`. On Subreddit Scraper, send `"includeNSFW": false` with capital letters when you use its own `subreddits` field.
 
 Every DeepMine Reddit Actor explains a run that returns zero rows in its status message and `OUTPUT` record, so an empty dataset never passes as a silent success.
 
