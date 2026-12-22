@@ -1,4 +1,4 @@
-# Switching from automation-lab/reddit-scraper: Change One Line, No Start Fee, Up to 5x Lower Post Cost
+# Switching from automation-lab/reddit-scraper: Change One Line, No Start Fee, 11x to 16x Lower Post Cost
 
 Move Automation Lab Reddit Scraper jobs to DeepMine's Reddit Actors by changing the Actor ID. Reddit Search Scraper reads Automation Lab's input keys as they are, so your saved input runs unchanged. There is no Reddit login, no cookie, no OAuth app, and no start fee.
 
@@ -120,7 +120,7 @@ To convert a saved input file to DeepMine's own field names instead, run `python
 
 ## Cost per 1,000 results
 
-Published Apify Store prices on December 4, 2026, in USD. Automation Lab also charges $0.003 for every run start. DeepMine charges no start fee.
+Published Apify Store prices on December 21, 2026, in USD. Automation Lab also charges $0.003 for every run start. DeepMine charges no start fee.
 
 | Apify plan | Automation Lab posts | Automation Lab comments | DeepMine Reddit Scraper, posts or comments |
 | --- | ---: | ---: | ---: |

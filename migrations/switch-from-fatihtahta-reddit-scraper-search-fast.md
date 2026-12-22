@@ -1,4 +1,4 @@
-# Switching from fatihtahta/reddit-scraper-search-fast: Change One Line, Explained Empty Runs, Up to 9.9x Lower Cost
+# Switching from fatihtahta/reddit-scraper-search-fast: Change One Line, Explained Empty Runs, Up to 23x Lower Cost
 
 Move Reddit Scraper Search Fast jobs to DeepMine by changing the Actor ID. Reddit Search Scraper reads Search Fast's input keys as they are, so your saved input runs unchanged. Every DeepMine run that returns zero rows says why in its status message and `OUTPUT` record, so an empty dataset is never mistaken for "nothing on Reddit". No Reddit login, cookie, or OAuth app is needed.
 
@@ -72,7 +72,7 @@ To convert a saved input file to DeepMine's own field names instead, run `node m
 
 ## Cost per 1,000 results
 
-Published Apify Store prices on December 4, 2026, in USD. Neither Actor charges a start fee.
+Published Apify Store prices on December 21, 2026, in USD. Neither Actor charges a start fee.
 
 | Apify plan | Search Fast | DeepMine Reddit Scraper | DeepMine is lower by |
 | --- | ---: | ---: | ---: |

@@ -82,7 +82,7 @@ Each comment row has `body`, `username`, `upVotes`, `createdAt`, `url` (the comm
 
 ## Cost per 1,000 comments
 
-Published Apify Store prices on December 4, 2026, in USD. Neither Actor charges a start fee.
+Published Apify Store prices on December 21, 2026, in USD. Neither Actor charges a start fee.
 
 | Apify plan | Comments Search | DeepMine Reddit Search Scraper | DeepMine is lower by |
 | --- | ---: | ---: | ---: |

@@ -1,4 +1,4 @@
-# Switching from apify/reddit-scraper: Change One Line, Up to 20x Lower Cost per Post
+# Switching from apify/reddit-scraper: Change One Line, Up to 57x Lower Cost per Post
 
 Move Apify Reddit Scraper jobs to DeepMine by changing the Actor ID. DeepMine Reddit Scraper reads Apify Reddit Scraper's input keys as they are, including `scrapeMode`, so your saved input runs unchanged in every scrape mode. No Reddit login, cookie, or OAuth app is needed, and there is no start fee or charge for empty results.
 
@@ -63,7 +63,7 @@ The run log shows a short note for each key it reads, such as `Input: using sear
 
 ## Cost per 1,000 results
 
-Published Apify Store prices on December 4, 2026, in USD. Apify Reddit Scraper also charges $0.001 per run start and $0.50 per 1,000 for its no-result event. DeepMine charges one rate for every result type and nothing for empty results.
+Published Apify Store prices on December 21, 2026, in USD. Apify Reddit Scraper also charges $0.001 per run start and $0.50 per 1,000 for its no-result event. DeepMine charges one rate for every result type and nothing for empty results.
 
 | Apify plan | Apify posts | Apify comments | Apify users | DeepMine Reddit Scraper, any result type |
 | --- | ---: | ---: | ---: | ---: |

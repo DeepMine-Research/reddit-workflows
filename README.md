@@ -92,17 +92,17 @@ Start with **Reddit Scraper** for mixed inputs, such as a search term and a thre
 | Actor | Use it for | Free | Bronze | Silver | Gold |
 | --- | --- | ---: | ---: | ---: | ---: |
 | [Reddit Scraper](https://apify.com/deepmine/reddit-scraper) | Search and collect posts, comments, users, and communities | $0.07 | $0.07 | $0.06 | $0.05 |
-| [Reddit Posts Scraper](https://apify.com/deepmine/reddit-posts-scraper) | Read posts by keyword, subreddit, user, or URL | $0.09 | $0.07 | $0.06 | $0.05 |
-| [Reddit Comments Scraper](https://apify.com/deepmine/reddit-comments-scraper) | Read comments and nested replies from thread URLs | $0.18 | $0.15 | $0.13 | $0.12 |
-| [Subreddit Scraper](https://apify.com/deepmine/subreddit-scraper) | Collect posts from communities you already know | $0.09 | $0.07 | $0.06 | $0.05 |
+| [Reddit Posts Scraper](https://apify.com/deepmine/reddit-posts-scraper) | Read posts by keyword, subreddit, user, or URL | $0.07 | $0.07 | $0.06 | $0.05 |
+| [Reddit Comments Scraper](https://apify.com/deepmine/reddit-comments-scraper) | Read comments and nested replies from thread URLs | $0.15 | $0.15 | $0.13 | $0.12 |
+| [Subreddit Scraper](https://apify.com/deepmine/subreddit-scraper) | Collect posts from communities you already know | $0.07 | $0.07 | $0.06 | $0.05 |
 | [Reddit Search Scraper](https://apify.com/deepmine/reddit-search-scraper) | Search by keyword across posts, comments, communities, or users | $0.07 | $0.07 | $0.06 | $0.05 |
-| [Reddit API](https://apify.com/deepmine/reddit-api) | Get structured Reddit rows from URLs and search terms | $0.49 | $0.35 | $0.29 | $0.12 |
+| [Reddit API](https://apify.com/deepmine/reddit-api) | Get structured Reddit rows from URLs and search terms | $0.09 | $0.09 | $0.08 | $0.07 |
 | [Reddit Subreddit Finder](https://apify.com/deepmine/reddit-subreddit-finder) | Discover communities by topic, with optional rules and activity | $0.69 | $0.69 | $0.55 | $0.35 |
-| [Reddit Trends Finder](https://apify.com/deepmine/subreddit-trend-finder) | Rank rising, hot, or new threads by momentum | $1.49 | $0.99 | $0.79 | $0.55 |
+| [Reddit Trends Finder](https://apify.com/deepmine/subreddit-trend-finder) | Rank rising, hot, or new threads by momentum | $0.99 | $0.99 | $0.79 | $0.55 |
 | [Reddit Mentions Scraper](https://apify.com/deepmine/reddit-mentions-scraper) | Track brand mentions in posts and comments, with sentiment labels and change tracking | $0.45 | $0.45 | $0.35 | $0.22 |
-| [Reddit Lead Generation Scraper](https://apify.com/deepmine/reddit-lead-gen-scraper) | Find public buying and recommendation requests | $0.59 | $0.45 | $0.35 | $0.22 |
+| [Reddit Lead Generation Scraper](https://apify.com/deepmine/reddit-lead-gen-scraper) | Find public buying and recommendation requests | $0.45 | $0.45 | $0.35 | $0.22 |
 
-The table shows USD per 1,000 delivered results, checked December 4, 2026 (UTC). Free, Bronze, Silver, and Gold are Apify's Free, Starter, Scale, and Business plans. Each Actor charges per result with no start fee. See its Store listing for all plans and current rates.
+The table shows USD per 1,000 delivered results, checked December 21, 2026 (UTC). Free, Bronze, Silver, and Gold are Apify's Free, Starter, Scale, and Business plans. Each Actor charges per result with no start fee. See its Store listing for all plans and current rates.
 
 **Zero rows is never a silent success.** When a run returns no rows, its status message says why, for example that Reddit has nothing matching the input, that a subreddit is not found or not public, or that Reddit refused the request and nothing is wrong with your input. The run's `OUTPUT` record lists every source with its status and reason, and rows you do not receive are not charged.
 
@@ -112,11 +112,11 @@ Each guide shows the one-line Actor ID change in Python, Node.js, cURL, and n8n,
 
 | Switching from | Guide |
 | --- | --- |
-| `trudax/reddit-scraper-lite` | [No session cookie, 4x to 8x lower cost](migrations/switch-from-trudax-reddit-scraper-lite.md) |
-| `automation-lab/reddit-scraper` | [No start fee, up to 5x lower post cost](migrations/switch-from-automation-lab-reddit-scraper.md) |
+| `trudax/reddit-scraper-lite` | [No session cookie, 20x to 25x lower cost](migrations/switch-from-trudax-reddit-scraper-lite.md) |
+| `automation-lab/reddit-scraper` | [No start fee, 11x to 16x lower post cost](migrations/switch-from-automation-lab-reddit-scraper.md) |
 | `harshmaur/reddit-scraper` and Pro | [Same input keys, no start fee](migrations/switch-from-harshmaur-reddit-scraper.md) |
-| `fatihtahta/reddit-scraper-search-fast` | [Explained empty runs, up to 9.9x lower cost](migrations/switch-from-fatihtahta-reddit-scraper-search-fast.md) |
-| `apify/reddit-scraper` | [Up to 20x lower cost per post](migrations/switch-from-apify-reddit-scraper.md) |
+| `fatihtahta/reddit-scraper-search-fast` | [Explained empty runs, up to 23x lower cost](migrations/switch-from-fatihtahta-reddit-scraper-search-fast.md) |
+| `apify/reddit-scraper` | [Up to 57x lower cost per post](migrations/switch-from-apify-reddit-scraper.md) |
 | `maximedupre/reddit-comments-search-scraper` | [Search Reddit comments for $0.07 per 1,000](migrations/switch-from-maximedupre-reddit-comments-search-scraper.md) |
 | Reddit RSS feeds and the n8n Reddit node | [Reddit API and RSS shutdown guide](reddit-api-and-rss-shutdown.md) |
 

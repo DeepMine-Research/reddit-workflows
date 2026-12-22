@@ -1,4 +1,4 @@
-# Migrating from trudax/reddit-scraper-lite: No Session Cookie, 4x to 8x Lower Cost
+# Migrating from trudax/reddit-scraper-lite: No Session Cookie, 20x to 25x Lower Cost
 
 Reddit Scraper Lite needs a Reddit `sessionToken` cookie for keyword search. DeepMine's Reddit Actors search, read threads, and read subreddits with no Reddit login, no cookie, and no OAuth app. They also accept Reddit Scraper Lite's input field names, so most saved inputs run after you change one line: the Actor ID.
 
@@ -139,7 +139,7 @@ Most post fields keep their Lite names: `dataType`, `id`, `parsedId`, `url`, `us
 
 ## Cost per 1,000 results
 
-Published Apify Store prices on December 4, 2026, in USD per 1,000 results.
+Published Apify Store prices on December 21, 2026, in USD per 1,000 results.
 
 | Apify plan | Reddit Scraper Lite | DeepMine Reddit Scraper | DeepMine is lower by |
 | --- | ---: | ---: | ---: |
@@ -148,7 +148,7 @@ Published Apify Store prices on December 4, 2026, in USD per 1,000 results.
 | Scale (Silver) | $1.27 plus platform usage | $0.06 | 21.2x |
 | Business (Gold) | $1.00 plus platform usage | **$0.05** | 20x |
 
-DeepMine Actors charge **no start fee** and no platform usage on top of the result price. Subreddit Scraper is $0.09 on Free. In the benchmark below, Reddit Scraper Lite's passing case cost $1.74 per 1,000 results on Starter once platform usage was added.
+DeepMine Actors charge **no start fee** and no platform usage on top of the result price. Subreddit Scraper is $0.07 on Free. In the benchmark below, Reddit Scraper Lite's passing case cost $1.74 per 1,000 results on Starter once platform usage was added.
 
 ## Speed and reliability
 

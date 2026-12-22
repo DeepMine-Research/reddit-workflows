@@ -83,7 +83,7 @@ If your next steps read fields from the Reddit node or the Reddit API, map them 
 
 ## Cost of an hourly feed
 
-DeepMine Reddit Scraper charges per result with no start fee: $0.07 on Free, $0.07 on Starter (Bronze), $0.06 on Scale (Silver), and $0.05 on Business (Gold) per 1,000 results, as published on December 15, 2026. Subreddit Scraper is $0.09 on Free. An hourly feed that finds 20 new posts an hour delivers 480 posts a day, which costs about $0.03 a day on Starter. An hour with no new posts costs nothing.
+DeepMine Reddit Scraper charges per result with no start fee: $0.07 on Free, $0.07 on Starter (Bronze), $0.06 on Scale (Silver), and $0.05 on Business (Gold) per 1,000 results, as published on December 21, 2026. Subreddit Scraper is $0.07 on Free. An hourly feed that finds 20 new posts an hour delivers 480 posts a day, which costs about $0.03 a day on Starter. An hour with no new posts costs nothing.
 
 ## What happens when a run finds nothing
 

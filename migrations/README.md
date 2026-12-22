@@ -2,15 +2,15 @@
 
 ## Switch in one line
 
-Each guide shows the Actor ID change in Python, Node.js, cURL, and n8n, the input and output field maps, and published prices on December 4, 2026. Your saved input keeps its field names: swap the Actor ID in code or n8n, or paste the input into the **JSON** tab of the DeepMine Actor's Input page in Apify Console.
+Each guide shows the Actor ID change in Python, Node.js, cURL, and n8n, the input and output field maps, and published prices on December 21, 2026. Your saved input keeps its field names: swap the Actor ID in code or n8n, or paste the input into the **JSON** tab of the DeepMine Actor's Input page in Apify Console.
 
 | Switching from | Guide | What changes |
 | --- | --- | --- |
-| `trudax/reddit-scraper-lite` | [No session cookie, 4x to 8x lower cost](switch-from-trudax-reddit-scraper-lite.md) | Only the Actor ID for most inputs. Lite field names are read as they are. |
+| `trudax/reddit-scraper-lite` | [No session cookie, 20x to 25x lower cost](switch-from-trudax-reddit-scraper-lite.md) | Only the Actor ID for most inputs. Lite field names are read as they are. |
 | `harshmaur/reddit-scraper` and Pro | [Same input keys, no start fee](switch-from-harshmaur-reddit-scraper.md) | Only the Actor ID for most inputs. Harshmaur field names are read as they are. |
-| `automation-lab/reddit-scraper` | [No start fee, up to 5x lower post cost](switch-from-automation-lab-reddit-scraper.md) | Only the Actor ID. Change an `outputFormat` of `"default"` to `"standard"`. |
-| `fatihtahta/reddit-scraper-search-fast` | [Explained empty runs, up to 9.9x lower cost](switch-from-fatihtahta-reddit-scraper-search-fast.md) | Only the Actor ID. Search Fast field names are read as they are. |
-| `apify/reddit-scraper` | [Up to 20x lower cost per post](switch-from-apify-reddit-scraper.md) | Only the Actor ID, in every scrape mode |
+| `automation-lab/reddit-scraper` | [No start fee, 11x to 16x lower post cost](switch-from-automation-lab-reddit-scraper.md) | Only the Actor ID. Change an `outputFormat` of `"default"` to `"standard"`. |
+| `fatihtahta/reddit-scraper-search-fast` | [Explained empty runs, up to 23x lower cost](switch-from-fatihtahta-reddit-scraper-search-fast.md) | Only the Actor ID. Search Fast field names are read as they are. |
+| `apify/reddit-scraper` | [Up to 57x lower cost per post](switch-from-apify-reddit-scraper.md) | Only the Actor ID, in every scrape mode |
 | `maximedupre/reddit-comments-search-scraper` | [Search Reddit comments for $0.07 per 1,000](switch-from-maximedupre-reddit-comments-search-scraper.md) | Only the Actor ID. Comments Search field names are read as they are. |
 | Reddit RSS feeds, the n8n RSS Read node, or the n8n Reddit node | [Reddit API and RSS shutdown guide](../reddit-api-and-rss-shutdown.md) | A drop-in n8n template that keeps RSS field names |
 
@@ -43,13 +43,13 @@ When your source input needs several runs, add `--plan`. The output is an array 
 
 ## Cost for comparable raw rows
 
-USD for one run and 1,000 raw rows, using listed seller charges on December 4, 2026 UTC. DeepMine prices checked December 15, 2026.
+USD for one run and 1,000 raw rows, using listed seller charges on December 21, 2026.
 
 <!-- price-sync: actor=deepmine/reddit-scraper -->
 The converted Reddit Scraper and Reddit Search Scraper runs cost **$0.07 Free**, **$0.07 Bronze**, **$0.06 Silver**, and **$0.05 Gold** per 1,000 results.
 
 <!-- price-sync: actor=deepmine/reddit-comments-scraper -->
-Reddit Comments Scraper, used for Bulk Comments, costs **$0.18 Free** and **$0.12 Gold** per 1,000 results.
+Reddit Comments Scraper, used for Bulk Comments, costs **$0.15 Free** and **$0.12 Gold** per 1,000 results.
 
 | Source and workload | Source Free | Source Gold | DeepMine savings Free / Gold |
 | --- | ---: | ---: | ---: |
@@ -63,9 +63,9 @@ Reddit Comments Scraper, used for Bulk Comments, costs **$0.18 Free** and **$0.1
 | [Apify Reddit Scraper](https://apify.com/apify/reddit-scraper), post rows | $4.001 | $2.501 | 98% / 98% |
 | Apify Reddit Scraper, comment rows | $3.201 | $2.001 | 98% / 98% |
 | [Maxime Dupre Comments Search](https://apify.com/maximedupre/reddit-comments-search-scraper), comment rows | $2.65 | $2.65 | 97% / 98% |
-| [Clearpath Bulk Comments](https://apify.com/clearpath/reddit-post-comments-bulk-scraper), 1 parent + 1,000 comments | $1.0035 | $1.0035 | 82% / 88% |
+| [Clearpath Bulk Comments](https://apify.com/clearpath/reddit-post-comments-bulk-scraper), 1 parent + 1,000 comments | $1.0035 | $1.0035 | 85% / 88% |
 
 <!-- price-sync: ignore -->
-For the Bulk Comments example, DeepMine counts the parent row too: $0.18018 Free or $0.12012 Gold. Percentages are rounded and compare the same plan tier. These examples exclude account credits, taxes, separate usage charges, and optional services. Trudax Lite also bills platform usage to the user, and Apify Reddit Scraper charges a separate no-result event. AI labels, bundled documents, and managed delivery are different workloads. Check the Store listings for current rates.
+For the Bulk Comments example, DeepMine counts the parent row too: $0.15015 Free or $0.12012 Gold. Percentages are rounded and compare the same plan tier. These examples exclude account credits, taxes, separate usage charges, and optional services. Trudax Lite also bills platform usage to the user, and Apify Reddit Scraper charges a separate no-result event. AI labels, bundled documents, and managed delivery are different workloads. Check the Store listings for current rates.
 
 For direct delivery, see the [Slack and Notion lead alerts](../README.md#slack-and-notion-lead-alerts) and [Google Sheets and HubSpot brand monitor](../README.md#brand-mentions-in-google-sheets-and-hubspot).
