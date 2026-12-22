@@ -27,7 +27,7 @@ Each snippet runs [Reddit Scraper](https://apify.com/deepmine/reddit-scraper) by
 
 Copy your `APIFY_TOKEN` from the [Apify integrations settings](https://console.apify.com/settings/integrations) first.
 
-**Python** (`pip install "apify-client>=3"`)
+**Python** (`pip install "apify-client>=2.5"`)
 
 ```python
 import os
@@ -45,7 +45,9 @@ run = client.actor("avf0RUdxmNzcfNrQL").call(  # Reddit Scraper
     },
     max_total_charge_usd=Decimal("0.05"),
 )
-for item in client.dataset(run.default_dataset_id).iterate_items():
+if not isinstance(run, dict):  # apify-client 3 returns an object
+    run = {"defaultDatasetId": run.default_dataset_id}
+for item in client.dataset(run["defaultDatasetId"]).iterate_items():
     print(item)
 ```
 
@@ -138,7 +140,7 @@ From the repository root, use either quickstart:
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
-python -m pip install 'apify-client>=3,<4'
+python -m pip install 'apify-client>=2.5,<4'
 python examples/reddit_search.py
 ```
 
@@ -241,6 +243,6 @@ python -m pip install 'llama-index-core>=0.14,<0.15'
 python rag/llamaindex_reddit_rag.py "passkeys" --subreddit webdev --limit 10
 ```
 
-Both loaders read the dataset from `run.default_dataset_id`. They use the Actor's `ragMarkdown` as document text, `ragChunkId` as the document ID, and `ragMetadata.url` as `metadata["source"]`. Rows that lack cited Markdown are skipped. Call `load_documents()` to use the documents in your own index. Keep the source field through retrieval so answers can link to the original post or comment.
+Both loaders read the default dataset of the run. They use the Actor's `ragMarkdown` as document text, `ragChunkId` as the document ID, and `ragMetadata.url` as `metadata["source"]`. Rows that lack cited Markdown are skipped. Call `load_documents()` to use the documents in your own index. Keep the source field through retrieval so answers can link to the original post or comment.
 
 This kit is [MIT licensed](LICENSE). Apify usage and Reddit content are subject to their respective terms.
