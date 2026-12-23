@@ -1,5 +1,37 @@
 # Reddit Workflows
 
+## Switch from Automation Lab in 10 seconds
+
+**From $0.05/1K Reddit results, all-in, $0 start, no login. 7x cheaper than the most used Reddit scraper on Apify.** Across the four jobs below the gap is 3x to 12x. For the first row, change one Actor ID and keep your input:
+
+```diff
+- run = client.actor("automation-lab/reddit-scraper").call(run_input=run_input)
++ run = client.actor("deepmine/reddit-scraper").call(run_input=run_input)
+```
+
+| Job | You use today | Preternix Actor | Starter | Business | Cheaper |
+| --- | --- | --- | ---: | ---: | ---: |
+| Reddit posts | `automation-lab/reddit-scraper` | [`deepmine/reddit-scraper`](https://apify.com/deepmine/reddit-scraper) | $1.00 to **$0.07** | $0.60 to **$0.05** | **12x** |
+| Reddit comments | `automation-lab/reddit-scraper` | [`deepmine/reddit-scraper`](https://apify.com/deepmine/reddit-scraper) | $0.65 to **$0.07** | $0.39 to **$0.05** | **7x** |
+| Posts of known subreddits | `automation-lab/reddit-scraper` | [`deepmine/subreddit-scraper`](https://apify.com/deepmine/subreddit-scraper) | $1.00 to **$0.07** | $0.60 to **$0.05** | **12x** |
+| Comments of known threads | `automation-lab/reddit-scraper` | [`deepmine/reddit-comments-scraper`](https://apify.com/deepmine/reddit-comments-scraper) | $0.65 to **$0.15** | $0.39 to **$0.12** | **3x** |
+
+USD per 1,000 results, Apify Store list prices checked December 22, 2026. "Cheaper" is the smallest gap over the Free, Starter, Scale and Business plans, rounded down. Start fees and add-ons of the other Actors are left out.
+
+**Input mapping, first row:** `urls`, `searchQueries`, `sort`, `timeFilter`, `maxPostsPerSource` and `includeComments` are read as they are. Posts, comments, users and communities cost the same. Leave out the `mcpDestination` fields: send rows on with n8n or Make instead.
+
+What you pay on each plan, with a $0 start fee:
+
+| Preternix price per 1,000 | Free | Starter | Scale | Business |
+| --- | ---: | ---: | ---: | ---: |
+| `deepmine/reddit-scraper` (Reddit results) | $0.07 | $0.07 | $0.06 | $0.05 |
+| `deepmine/subreddit-scraper` (Reddit posts) | $0.07 | $0.07 | $0.06 | $0.05 |
+| `deepmine/reddit-comments-scraper` (comments) | $0.15 | $0.15 | $0.13 | $0.12 |
+
+You need an Apify account and token to run the Actors. The other rows can use different field names, so check the [input guides](migrations/README.md) before you switch them.
+
+**Ready to import:** [n8n](https://github.com/Preternix/apify-n8n-templates/blob/main/drop-in/n8n/reddit.json), [Make](https://github.com/Preternix/apify-n8n-templates/blob/main/drop-in/make/reddit.json) and [MCP](https://github.com/Preternix/apify-n8n-templates/blob/main/drop-in/mcp/reddit.json) files for this job, the [switch guide](https://preternix.com/switch/reddit/) on [preternix.com](https://preternix.com), or [all templates](https://preternix.com/templates/).
+
 Collect public Reddit posts and comments, send brand alerts, capture buying signals, or index Reddit discussions in a retrieval pipeline. This MIT-licensed starter kit includes n8n workflow imports, MCP configs for AI agents, and Python and Node.js examples for [DeepMine Reddit Actors on Apify](https://apify.com/deepmine/reddit-scraper).
 
 - [Replace Reddit RSS feeds and the n8n Reddit node](reddit-api-and-rss-shutdown.md) before Reddit's API changes on January 12, 2027
@@ -9,15 +41,6 @@ Collect public Reddit posts and comments, send brand alerts, capture buying sign
 - [Import an n8n workflow](#import-an-n8n-workflow)
 - [Connect an AI agent with MCP](#connect-an-ai-agent-with-mcp)
 - [Load Reddit Markdown into LangChain or LlamaIndex](#load-cited-markdown-for-rag)
-
-**All-in prices, checked December 15, 2026** (USD per 1,000 results, no start fees):
-
-| Actor | Use it for | Free | Business |
-| --- | --- | ---: | ---: |
-| [Reddit Scraper](https://apify.com/deepmine/reddit-scraper) | Posts, comments, users and communities | $0.07 | $0.05 |
-| [Reddit Mentions Scraper](https://apify.com/deepmine/reddit-mentions-scraper) | Brand mentions with sentiment labels | $0.45 | $0.22 |
-
-For comparison, `trudax/reddit-scraper-lite` lists $1.80 on Free and $1.00 on Business per 1,000 results.
 
 > **Running 100k+ rows a month?** Email [enterprise@preternix.com](mailto:enterprise@preternix.com) for a free 1,000-row side-by-side test and a Business plan cost projection.
 
@@ -91,7 +114,7 @@ The same ID is on the Actor's **API** tab in Apify Console. The name `deepmine/r
 
 Start with **Reddit Scraper** for mixed inputs, such as a search term and a thread URL in one run. Pick a specialist when you know the source or want ranked mentions, buying signals, or community discovery.
 
-| Actor | Use it for | Free | Bronze | Silver | Gold |
+| Actor | Use it for | Free | Starter | Scale | Business |
 | --- | --- | ---: | ---: | ---: | ---: |
 | [Reddit Scraper](https://apify.com/deepmine/reddit-scraper) | Search and collect posts, comments, users, and communities | $0.07 | $0.07 | $0.06 | $0.05 |
 | [Reddit Posts Scraper](https://apify.com/deepmine/reddit-posts-scraper) | Read posts by keyword, subreddit, user, or URL | $0.07 | $0.07 | $0.06 | $0.05 |
@@ -104,7 +127,7 @@ Start with **Reddit Scraper** for mixed inputs, such as a search term and a thre
 | [Reddit Mentions Scraper](https://apify.com/deepmine/reddit-mentions-scraper) | Track brand mentions in posts and comments, with sentiment labels and change tracking | $0.45 | $0.45 | $0.35 | $0.22 |
 | [Reddit Lead Generation Scraper](https://apify.com/deepmine/reddit-lead-gen-scraper) | Find public buying and recommendation requests | $0.45 | $0.45 | $0.35 | $0.22 |
 
-The table shows USD per 1,000 delivered results, checked December 21, 2026 (UTC). Free, Bronze, Silver, and Gold are Apify's Free, Starter, Scale, and Business plans. Each Actor charges per result with no start fee. See its Store listing for all plans and current rates.
+The table shows USD per 1,000 delivered results, checked December 22, 2026. The columns are your Apify plan. Each Actor charges per result with no start fee. See its Store listing for all plans and current rates.
 
 **Zero rows is never a silent success.** When a run returns no rows, its status message says why, for example that Reddit has nothing matching the input, that a subreddit is not found or not public, or that Reddit refused the request and nothing is wrong with your input. The run's `OUTPUT` record lists every source with its status and reason, and rows you do not receive are not charged.
 
